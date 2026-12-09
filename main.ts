@@ -9,7 +9,8 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const LINE = 'My alarm clock filed for overtime, my bus took the scenic route, and my shoes staged a protest — I arrived fashionably late.';
 
-// The gate accepts 1-140 characters; fail loudly instead of submitting an invalid entry.
+// The gate accepts 1-140 characters and exactly one sentence;
+// fail loudly instead of submitting an invalid entry.
 if (LINE.length < 1 || LINE.length > 140) {
   throw new Error(`entry line must be 1-140 characters, got ${LINE.length}`);
 }
